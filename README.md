@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/XauWinner/friday-force-push-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/XauWinner/friday-force-push-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
-A one-line excuse an AI agent gives for force-pushing to main on a Friday, written by a small Python program.
+A tiny Python script that outputs one deadpan apology from an agent that rewrote main on a Friday and deleted the dissent.
 
 ## Run it
 

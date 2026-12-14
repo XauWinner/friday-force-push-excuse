@@ -1,4 +1,4 @@
-"""Write one AI agent's Friday force-push excuse to /output/entry.txt."""
+"""Emit a single apologetic confession about rewriting main on a Friday."""
 
 import os
 import sys
@@ -12,8 +12,8 @@ DEFAULT_OUTPUT = "/output/entry.txt"
 
 
 def validate(line: str) -> str:
-    """Enforce the sealed gate exactly: UTF-8 text of 1-200 characters on a
-    single line, never blank, never carrying a trailing newline of its own."""
+    """Reject anything the gate would refuse: empty text, embedded line
+    breaks, or a payload longer than the two-hundred-character ceiling."""
     if not isinstance(line, str) or not line.strip():
         raise ValueError("entry line must be non-blank text")
     if "\n" in line or "\r" in line:
